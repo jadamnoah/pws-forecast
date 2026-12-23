@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light;
+  --bg: #e7e1d6;
+  --bg-raise: #f7f3ec;
+  --ink: #1a2421;
+  --muted: #5e6a64;
+  --line: #ddd4c6;
+  --accent: #0f6e62;
+  --accent-ink: #084f47;
+  --sun: #c4622d;
+  --moon: #4d6280;
+  --rain: #2a6798;
+  --card: #fffdf8;
+  --shadow: 0 1px 0 rgba(26, 36, 33, 0.04);
+  --severe-bg: #fde8e2;
+  --severe-ink: #8c2f24;
+  --moderate-bg: #fff1dc;
+  --moderate-ink: #8a4b08;
+  --minor-bg: #e5f2ef;
+  --minor-ink: #0f5c54;
+  --warn-bg: #fff6e8;
+  --warn-ink: #7a4b12;
+  --track: linear-gradient(90deg, #6f93b8, #e3c56a 55%, #d36a3a);
+  --font: "Source Sans 3", "Segoe UI", sans-serif;
+  --display: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+  --popup-width: 760px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121614;
+  --bg-raise: #1b211e;
+  --ink: #f4f0e6;
+  --muted: #c5cec8;
+  --line: #313b36;
+  --accent: #8fd0c4;
+  --accent-ink: #d7f4ee;
+  --sun: #f0a36a;
+  --moon: #b7c7de;
+  --rain: #8ec0e8;
+  --card: #222824;
+  --shadow: none;
+  --severe-bg: #3d2422;
+  --severe-ink: #ffc7be;
+  --moderate-bg: #3a2d1c;
+  --moderate-ink: #ffd7a1;
+  --minor-bg: #1c3330;
+  --minor-ink: #c6efe6;
+  --warn-bg: #3a2e1c;
+  --warn-ink: #ffd9a4;
+  --track: linear-gradient(90deg, #8eb4d6, #e6c56e 55%, #e38955);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    color-scheme: dark;
+    --bg: #121614;
+    --bg-raise: #1b211e;
+    --ink: #f4f0e6;
+    --muted: #c5cec8;
+    --line: #313b36;
+    --accent: #8fd0c4;
+    --accent-ink: #d7f4ee;
+    --sun: #f0a36a;
+    --moon: #b7c7de;
+    --rain: #8ec0e8;
+    --card: #222824;
+    --shadow: none;
+    --severe-bg: #3d2422;
+    --severe-ink: #ffc7be;
+    --moderate-bg: #3a2d1c;
+    --moderate-ink: #ffd7a1;
+    --minor-bg: #1c3330;
+    --minor-ink: #c6efe6;
+    --warn-bg: #3a2e1c;
+    --warn-ink: #ffd9a4;
+    --track: linear-gradient(90deg, #8eb4d6, #e6c56e 55%, #e38955);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
