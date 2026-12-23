@@ -1,0 +1,15 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Do not commit archives or a local uploads drop of the extension zip
+*.zip
+uploads/
+
+# Local dependencies, if a toolchain is added later
+node_modules/
